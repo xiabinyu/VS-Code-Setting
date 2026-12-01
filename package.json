@@ -2,7 +2,7 @@
   "name": "ime-pane-switch",
   "displayName": "IME Pane Switch",
   "description": "Switch Windows IME per VS Code pane: editor/terminal English, Copilot Chat Chinese.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "local",
   "engines": {
     "vscode": "^1.85.0"
@@ -31,6 +31,11 @@
       {
         "command": "imePaneSwitch.navigate",
         "title": "IME: Run Navigation Command, then Set IM"
+      },
+      {
+        "command": "imePaneSwitch.searchCodexHistory",
+        "category": "Chat",
+        "title": "Search Codex and Copilot History (搜索历史对话)"
       }
     ],
     "configuration": {

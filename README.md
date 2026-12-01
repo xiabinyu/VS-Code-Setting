@@ -28,6 +28,13 @@
 1. 按 `Ctrl+Shift+P`，运行 `Developer: Install Extension from Location...`，选择本目录。
 2. 重启 VS Code。
 
+## 搜索 Codex 和 Copilot 历史对话
+
+按 `Ctrl+Shift+P`，运行 **Chat: Search Codex and Copilot History (搜索历史对话)**。输入关键词后，结果会标明来源。选择会话可打开只读对话并定位到第一条命中，也可以按 `Ctrl+F` 继续查找。
+
+- **Codex**。搜索本机保存的提问和回复，包括已归档会话。默认读取 `%USERPROFILE%\.codex` 下的 `sessions` 和 `archived_sessions`，也支持 `CODEX_HOME`。
+- **Copilot**。搜索 VS Code 本地保存的工作区会话和空窗口会话，支持 `.jsonl` 和 `.json`。读取提问和回复文本，搜索在本机执行。
+
 ## 快捷键示例（keybindings.json）
 
 ```json

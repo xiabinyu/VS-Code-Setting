@@ -1,5 +1,6 @@
 const vscode = require('vscode');
 const { exec } = require('child_process');
+const { registerCodexHistory } = require('./codex-history');
 
 function cfg() {
   return vscode.workspace.getConfiguration('imePaneSwitch');
@@ -44,6 +45,7 @@ async function navigate(args) {
 }
 
 function activate(context) {
+  registerCodexHistory(context);
   context.subscriptions.push(
     vscode.commands.registerCommand('imePaneSwitch.toEditor', toEditor),
     vscode.commands.registerCommand('imePaneSwitch.toChat', toChat),
